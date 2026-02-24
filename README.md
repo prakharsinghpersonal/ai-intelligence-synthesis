@@ -1,0 +1,1 @@
+# ai-intelligence-synthesis\n\n**MarketIntel: Competitive Synthesis Agents - Autonomous intelligence-gathering workflow leveraging LangChain and OpenAI.**\n\n## Tech Stack\n- Python\n- LangChain\n- Snowflake\n- text-embedding-3-large\n

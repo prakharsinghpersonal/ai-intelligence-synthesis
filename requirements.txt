@@ -1,0 +1,4 @@
+langchain
+openai
+snowflake-connector-python
+chromadb
